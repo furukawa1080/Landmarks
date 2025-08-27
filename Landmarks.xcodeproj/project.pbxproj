@@ -6,17 +6,36 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		EC2E78372E5ECAB80041D359 /* LandmarksApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC2E78332E5ECAB80041D359 /* LandmarksApp.swift */; };
+		EC2E783F2E5ECAB80041D359 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EC2E78322E5ECAB80041D359 /* Assets.xcassets */; };
+		EC2E78552E5ECC020041D359 /* FavoriteButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC2E78462E5ECC020041D359 /* FavoriteButton.swift */; };
+		EC2E78562E5ECC020041D359 /* ModelData.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC2E78492E5ECC020041D359 /* ModelData.swift */; };
+		EC2E78572E5ECC020041D359 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC2E784F2E5ECC020041D359 /* ContentView.swift */; };
+		EC2E78582E5ECC020041D359 /* CircleImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC2E784E2E5ECC020041D359 /* CircleImage.swift */; };
+		EC2E78592E5ECC020041D359 /* Landmark.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC2E78482E5ECC020041D359 /* Landmark.swift */; };
+		EC2E785A2E5ECC020041D359 /* MapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC2E78532E5ECC020041D359 /* MapView.swift */; };
+		EC2E785B2E5ECC020041D359 /* LandmarkRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC2E78522E5ECC020041D359 /* LandmarkRow.swift */; };
+		EC2E785C2E5ECC020041D359 /* LandmarkList.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC2E78512E5ECC020041D359 /* LandmarkList.swift */; };
+		EC2E785D2E5ECC020041D359 /* LandmarkDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC2E78502E5ECC020041D359 /* LandmarkDetail.swift */; };
+		EC2E785E2E5ECC020041D359 /* landmarkData.json in Resources */ = {isa = PBXBuildFile; fileRef = EC2E784C2E5ECC020041D359 /* landmarkData.json */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		EC2E78322E5ECAB80041D359 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EC2E78332E5ECAB80041D359 /* LandmarksApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandmarksApp.swift; sourceTree = "<group>"; };
+		EC2E78462E5ECC020041D359 /* FavoriteButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteButton.swift; sourceTree = "<group>"; };
+		EC2E78482E5ECC020041D359 /* Landmark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Landmark.swift; sourceTree = "<group>"; };
+		EC2E78492E5ECC020041D359 /* ModelData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelData.swift; sourceTree = "<group>"; };
+		EC2E784C2E5ECC020041D359 /* landmarkData.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = landmarkData.json; sourceTree = "<group>"; };
+		EC2E784E2E5ECC020041D359 /* CircleImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleImage.swift; sourceTree = "<group>"; };
+		EC2E784F2E5ECC020041D359 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		EC2E78502E5ECC020041D359 /* LandmarkDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandmarkDetail.swift; sourceTree = "<group>"; };
+		EC2E78512E5ECC020041D359 /* LandmarkList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandmarkList.swift; sourceTree = "<group>"; };
+		EC2E78522E5ECC020041D359 /* LandmarkRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandmarkRow.swift; sourceTree = "<group>"; };
+		EC2E78532E5ECC020041D359 /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
 		EC407EE32E5BFBA100E8D7AE /* Landmarks.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Landmarks.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		EC407EE52E5BFBA100E8D7AE /* Landmarks */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Landmarks;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		EC407EE02E5BFBA100E8D7AE /* Frameworks */ = {
@@ -29,11 +48,70 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		EC2E78422E5ECB520041D359 /* Landmarks */ = {
+			isa = PBXGroup;
+			children = (
+				EC2E78322E5ECAB80041D359 /* Assets.xcassets */,
+				EC2E78332E5ECAB80041D359 /* LandmarksApp.swift */,
+				EC2E78642E5ECC5C0041D359 /* Model */,
+				EC2E78632E5ECC430041D359 /* Resources */,
+				EC2E78622E5ECC1B0041D359 /* Views */,
+			);
+			path = Landmarks;
+			sourceTree = "<group>";
+		};
+		EC2E78622E5ECC1B0041D359 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				EC2E784F2E5ECC020041D359 /* ContentView.swift */,
+				EC2E78672E5ECD250041D359 /* Helper */,
+				EC2E78652E5ECC7F0041D359 /* Landmarks */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		EC2E78632E5ECC430041D359 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				EC2E784C2E5ECC020041D359 /* landmarkData.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		EC2E78642E5ECC5C0041D359 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				EC2E78482E5ECC020041D359 /* Landmark.swift */,
+				EC2E78492E5ECC020041D359 /* ModelData.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		EC2E78652E5ECC7F0041D359 /* Landmarks */ = {
+			isa = PBXGroup;
+			children = (
+				EC2E78502E5ECC020041D359 /* LandmarkDetail.swift */,
+				EC2E78512E5ECC020041D359 /* LandmarkList.swift */,
+				EC2E78522E5ECC020041D359 /* LandmarkRow.swift */,
+			);
+			path = Landmarks;
+			sourceTree = "<group>";
+		};
+		EC2E78672E5ECD250041D359 /* Helper */ = {
+			isa = PBXGroup;
+			children = (
+				EC2E784E2E5ECC020041D359 /* CircleImage.swift */,
+				EC2E78532E5ECC020041D359 /* MapView.swift */,
+				EC2E78462E5ECC020041D359 /* FavoriteButton.swift */,
+			);
+			path = Helper;
+			sourceTree = "<group>";
+		};
 		EC407EDA2E5BFBA100E8D7AE = {
 			isa = PBXGroup;
 			children = (
-				EC407EE52E5BFBA100E8D7AE /* Landmarks */,
 				EC407EE42E5BFBA100E8D7AE /* Products */,
+				EC2E78422E5ECB520041D359 /* Landmarks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -59,9 +137,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				EC407EE52E5BFBA100E8D7AE /* Landmarks */,
 			);
 			name = Landmarks;
 			packageProductDependencies = (
@@ -109,6 +184,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EC2E783F2E5ECAB80041D359 /* Assets.xcassets in Resources */,
+				EC2E785E2E5ECC020041D359 /* landmarkData.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +196,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EC2E785B2E5ECC020041D359 /* LandmarkRow.swift in Sources */,
+				EC2E785A2E5ECC020041D359 /* MapView.swift in Sources */,
+				EC2E78582E5ECC020041D359 /* CircleImage.swift in Sources */,
+				EC2E785D2E5ECC020041D359 /* LandmarkDetail.swift in Sources */,
+				EC2E78562E5ECC020041D359 /* ModelData.swift in Sources */,
+				EC2E785C2E5ECC020041D359 /* LandmarkList.swift in Sources */,
+				EC2E78572E5ECC020041D359 /* ContentView.swift in Sources */,
+				EC2E78552E5ECC020041D359 /* FavoriteButton.swift in Sources */,
+				EC2E78372E5ECAB80041D359 /* LandmarksApp.swift in Sources */,
+				EC2E78592E5ECC020041D359 /* Landmark.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
